@@ -1,9 +1,9 @@
 {
-    "status": "ok",
-    "since": 1796096888,
-    "last_notified": 0,
+    "status": "soc",
+    "since": 1796377674,
+    "last_notified": 1796377674,
     "last_ok": 1796096888,
-    "hb": "2026-12-03",
-    "riepilogo": "Notte: carica 19.5% sotto la soglia 20%, ma senza sole e' il ciclo normale e la rete c'e'. Si rivaluta di giorno. Carica 19.5%, batteria 0 W, casa 5398 W, rete 5398 W, solare 0 W.",
-    "riepilogo_ts": 1796325575
+    "hb": "2026-12-04",
+    "riepilogo": "Carica 19.8% sotto la soglia 20%, con il sole gia' alto: la batteria non si sta ricaricando. Carica 19.8%, batteria 0 W, casa 37547 W, rete 6806 W, solare 30741 W.",
+    "riepilogo_ts": 1796377674
 }
