@@ -3,11 +3,11 @@
     "since": 1796544885,
     "last_notified": 1796544885,
     "last_ok": 1796467180,
-    "hb": "2026-12-10",
-    "notte_dump": "2026-12-10 07",
-    "etot_ref": 235206.5,
-    "ref_ts": 1796885285,
+    "hb": "2026-12-11",
+    "notte_dump": "2026-12-11 00",
+    "etot_ref": 235351.4,
+    "ref_ts": 1796944434,
     "prod_bad": true,
-    "riepilogo": "Notte: nessuna produzione attesa. Potenza 700 W. Ultimo dato 07:45.",
-    "riepilogo_ts": 1796885285
+    "riepilogo": "Notte: nessuna produzione attesa. Potenza 0 W. Ultimo dato 00:10.",
+    "riepilogo_ts": 1796944434
 }
