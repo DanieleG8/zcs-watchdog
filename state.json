@@ -1,12 +1,12 @@
 {
     "status": "ok",
-    "since": 1797259504,
+    "since": 1797334330,
     "last_notified": 0,
-    "last_ok": 1797259504,
-    "hb": "2026-12-14",
-    "etot_ref": 235879.9,
-    "ref_ts": 1797259504,
+    "last_ok": 1797334330,
+    "hb": "2026-12-15",
+    "etot_ref": 235958.8,
+    "ref_ts": 1797334330,
     "prod_bad": false,
-    "riepilogo": "Media 5921 W negli ultimi 5 min (soglia 1000 W). Potenza istantanea 4500 W. Ultimo dato 15:42.",
-    "riepilogo_ts": 1797259504
+    "riepilogo": "Media 3796 W negli ultimi 1247 min (soglia 1000 W). Potenza istantanea 16990 W. Ultimo dato 12:26.",
+    "riepilogo_ts": 1797334330
 }
