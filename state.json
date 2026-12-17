@@ -1,12 +1,13 @@
 {
-    "status": "ok",
-    "since": 1797506001,
+    "status": "unreachable",
+    "since": 1797528003,
     "last_notified": 0,
     "last_ok": 1797506001,
     "hb": "2026-12-17",
-    "etot_ref": 236201,
-    "ref_ts": 1797506001,
+    "notte_dump": "2026-12-17 18",
+    "etot_ref": 236246.4,
+    "ref_ts": 1797529221,
     "prod_bad": false,
-    "riepilogo": "Media 21316 W negli ultimi 5 min (soglia 1000 W). Potenza istantanea 20830 W. Ultimo dato 12:12.",
-    "riepilogo_ts": 1797506001
+    "riepilogo": "Notte: nessuna produzione attesa. Potenza 0 W. Ultimo dato 18:35.",
+    "riepilogo_ts": 1797529221
 }
