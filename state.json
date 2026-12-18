@@ -1,13 +1,12 @@
 {
-    "status": "unreachable",
-    "since": 1797528003,
+    "status": "ok",
+    "since": 1797599349,
     "last_notified": 0,
-    "last_ok": 1797506001,
+    "last_ok": 1797599349,
     "hb": "2026-12-18",
-    "notte_dump": "2026-12-18 07",
-    "etot_ref": 236246.5,
-    "ref_ts": 1797575869,
+    "etot_ref": 236304.4,
+    "ref_ts": 1797599045,
     "prod_bad": false,
-    "riepilogo": "Notte: nessuna produzione attesa. Potenza 0 W. Ultimo dato 07:32.",
-    "riepilogo_ts": 1797575869
+    "riepilogo": "0.00 kWh in 5 min (finestra 60 min, soglia 1000 W). Potenza istantanea 18380 W. Ultimo dato 14:01.",
+    "riepilogo_ts": 1797599349
 }
