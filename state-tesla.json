@@ -1,9 +1,9 @@
 {
     "status": "ok",
-    "since": 1797684233,
+    "since": 1797701907,
     "last_notified": 0,
-    "last_ok": 1797684233,
+    "last_ok": 1797701907,
     "hb": "2026-12-19",
-    "riepilogo": "Carica 90.8%, batteria -2820 W, casa 2565 W, rete -7004 W, solare 12389 W.",
-    "riepilogo_ts": 1797684233
+    "riepilogo": "Carica 35%, batteria 3510 W, casa 4078 W, rete 568 W, solare 0 W.",
+    "riepilogo_ts": 1797701907
 }
