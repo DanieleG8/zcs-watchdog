@@ -1,9 +1,9 @@
 {
-    "status": "soc",
-    "since": 1797753229,
-    "last_notified": 1797753229,
-    "last_ok": 1797701907,
+    "status": "ok",
+    "since": 1797775898,
+    "last_notified": 0,
+    "last_ok": 1797775898,
     "hb": "2026-12-20",
-    "riepilogo": "Carica 19.7% sotto la soglia 20%, con il sole gia' alto: la batteria non si sta ricaricando. Carica 19.7%, batteria -950 W, casa 2763 W, rete 0 W, solare 3713 W.",
-    "riepilogo_ts": 1797753229
+    "riepilogo": "Carica 77.3%, batteria -4990 W, casa 2232 W, rete -5001 W, solare 12223 W.",
+    "riepilogo_ts": 1797775898
 }
