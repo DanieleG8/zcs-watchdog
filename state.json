@@ -1,13 +1,13 @@
 {
-    "status": "ok",
-    "since": 1798119597,
+    "status": "unreachable",
+    "since": 1798158500,
     "last_notified": 0,
     "last_ok": 1798119597,
-    "hb": "2026-12-24",
-    "notte_dump": "2026-12-24 21",
+    "hb": "2026-12-25",
+    "notte_dump": "2026-12-25 01",
     "etot_ref": 236852,
-    "ref_ts": 1798143462,
+    "ref_ts": 1798158804,
     "prod_bad": false,
-    "riepilogo": "Notte: nessuna produzione attesa. Potenza 0 W. Ultimo dato 21:10.",
-    "riepilogo_ts": 1798143462
+    "riepilogo": "Notte: nessuna produzione attesa. Potenza 0 W. Ultimo dato 01:32.",
+    "riepilogo_ts": 1798158804
 }
