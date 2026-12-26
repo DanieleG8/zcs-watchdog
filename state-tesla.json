@@ -4,6 +4,6 @@
     "last_notified": 0,
     "last_ok": 1798302479,
     "hb": "2026-12-26",
-    "riepilogo": "Carica 68.9%, batteria 3200 W, casa 2932 W, rete -268 W, solare 0 W.",
-    "riepilogo_ts": 1798302479
+    "riepilogo": "Notte: carica 19.7% sotto la soglia 20%, ma senza sole e' il ciclo normale e la rete c'e'. Si rivaluta di giorno. Carica 19.7%, batteria 0 W, casa 2987 W, rete 2987 W, solare 0 W.",
+    "riepilogo_ts": 1798317289
 }
