@@ -4,9 +4,10 @@
     "last_notified": 0,
     "last_ok": 1798278414,
     "hb": "2026-12-26",
-    "etot_ref": 236958.9,
-    "ref_ts": 1798278110,
+    "notte_dump": "2026-12-26 17",
+    "etot_ref": 237064.2,
+    "ref_ts": 1798302476,
     "prod_bad": false,
-    "riepilogo": "0.00 kWh in 5 min (finestra 60 min, soglia 1000 W). Potenza istantanea 9060 W. Ultimo dato 10:40.",
-    "riepilogo_ts": 1798278414
+    "riepilogo": "Notte: nessuna produzione attesa. Potenza 0 W. Ultimo dato 17:23.",
+    "riepilogo_ts": 1798302476
 }
