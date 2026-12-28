@@ -1,13 +1,12 @@
 {
-    "status": "ok",
-    "since": 1798366784,
-    "last_notified": 0,
+    "status": "zero",
+    "since": 1798445567,
+    "last_notified": 1798445567,
     "last_ok": 1798366784,
     "hb": "2026-12-28",
-    "notte_dump": "2026-12-28 03",
-    "etot_ref": 237161.8,
-    "ref_ts": 1798423279,
-    "prod_bad": false,
-    "riepilogo": "Notte: nessuna produzione attesa. Potenza 0 W. Ultimo dato 02:57.",
-    "riepilogo_ts": 1798423279
+    "etot_ref": 237164.8,
+    "ref_ts": 1798445567,
+    "prod_bad": true,
+    "riepilogo": "Solo 3.00 kWh in 371 min: 485 W medi contro una soglia di 1000 W. Il portale segna 6050 W ma quell'energia non entra da nessuna parte. Totale 237164.8 kWh. Ultimo dato 09:09.",
+    "riepilogo_ts": 1798445567
 }
