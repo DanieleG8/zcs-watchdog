@@ -4,10 +4,10 @@
     "last_notified": 0,
     "last_ok": 1798632532,
     "hb": "2026-12-31",
-    "notte_dump": "2026-12-31 01",
-    "etot_ref": 237474.3,
-    "ref_ts": 1798678633,
+    "notte_dump": "2026-12-31 08",
+    "etot_ref": 237474.5,
+    "ref_ts": 1798701556,
     "prod_bad": false,
-    "riepilogo": "Notte: nessuna produzione attesa. Potenza 0 W. Ultimo dato 01:53.",
-    "riepilogo_ts": 1798678633
+    "riepilogo": "Notte: nessuna produzione attesa. Potenza 1110 W. Ultimo dato 08:11.",
+    "riepilogo_ts": 1798701556
 }
