@@ -1,13 +1,13 @@
 {
     "status": "ok",
-    "since": 1798632532,
+    "since": 1798729263,
     "last_notified": 0,
-    "last_ok": 1798632532,
+    "last_ok": 1798729263,
     "hb": "2026-12-31",
-    "notte_dump": "2026-12-31 08",
-    "etot_ref": 237474.5,
-    "ref_ts": 1798701556,
+    "notte_dump": "2026-12-31 16",
+    "etot_ref": 237520.6,
+    "ref_ts": 1798731697,
     "prod_bad": false,
-    "riepilogo": "Notte: nessuna produzione attesa. Potenza 1110 W. Ultimo dato 08:11.",
-    "riepilogo_ts": 1798701556
+    "riepilogo": "Notte: nessuna produzione attesa. Potenza 160 W. Ultimo dato 16:35.",
+    "riepilogo_ts": 1798731697
 }
